@@ -27,3 +27,14 @@ jobs:
           TAG: ${{ github.ref_name }}
         # Rerun-safe: skip creation if a release for the tag already exists.
         run: gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --generate-notes
+
+  upload-release-report:
+    needs: generate-release
+    if: needs.generate-release.result == 'success'
+    permissions:
+      actions: read
+      contents: read
+    uses: kyma-project/compliancy/.github/workflows/notify-release-report.yml@2ac946bd8660cce3e1f0f6ad7399e65a7f623061
+    secrets: inherit
+    with:
+      release_version: ${{ github.ref_name }}
