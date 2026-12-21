@@ -222,8 +222,8 @@ github.com/kyma-project/infrastructure-manager v0.0.0-20261216165403-aa58d4c44ce
 github.com/kyma-project/infrastructure-manager v0.0.0-20261216165403-aa58d4c44ceb/go.mod h1:hs6QQKZRvyI1eZYu+2vCzUvs/3ckgCCOuJpWT2QWz8I=
 github.com/kyma-project/lifecycle-manager/api v1.0.0 h1:gUXHjaNMWSt2tskUHG3tijXmh4SdCs0X+SiEDC9hXGA=
 github.com/kyma-project/lifecycle-manager/api v1.0.0/go.mod h1:wbr1nMJFdpQo25JLle8oEub1SBpgClulxOPAPqjcm4c=
-github.com/kyma-project/registry-cache v0.0.0-20261215182142-a9475242502f h1:cS2NQyiSBfMllfITc8ZCt9jrBh/Rg4oPn/fQu0oFjoQ=
-github.com/kyma-project/registry-cache v0.0.0-20261215182142-a9475242502f/go.mod h1:ATwMgklHhN2B3pwcSBrERzuNsvXHMtxAqTejfVaVGJc=
+github.com/kyma-project/registry-cache v0.0.0-20261221090353-04a4330c8e79 h1:SIWeTPret3V40wB52cDl8viDWggT76RAx8UP3sQdYb0=
+github.com/kyma-project/registry-cache v0.0.0-20261221090353-04a4330c8e79/go.mod h1:xuROZsAUISeO96/WzESwWBIKLhl4abZum8mByVcCjpc=
 github.com/labstack/echo/v4 v4.15.4 h1:DL45vVYa+BWE+XuW+zZNd9H0YEdZ80UAWJGcTVW4EVs=
 github.com/labstack/echo/v4 v4.15.4/go.mod h1:CuMetKIRwsuO/qlAgMq+KTAalwGoB/h4tC+yPdrTj1g=
 github.com/labstack/gommon v0.5.0 h1:6VSQ2NOzsnEJ5W6+84E0RbcaDDmgB6NIAzWCczTEe6c=
