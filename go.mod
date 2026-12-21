@@ -47,7 +47,7 @@ require (
 	github.com/hashicorp/go-multierror v1.1.1 // indirect
 	github.com/json-iterator/go v1.1.13-0.20220915233716-71ac16282d12 // indirect
 	github.com/kyma-project/lifecycle-manager/api v1.0.0 // indirect
-	github.com/kyma-project/registry-cache v0.0.0-20261215182142-a9475242502f // indirect
+	github.com/kyma-project/registry-cache v0.0.0-20261221090353-04a4330c8e79 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
