@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/gardener/gardener v1.151.2
 	github.com/gardener/gardener/pkg/apis v1.151.2
-	github.com/kyma-project/infrastructure-manager v0.0.0-20261216165403-aa58d4c44ceb
+	github.com/kyma-project/infrastructure-manager v0.0.0-20261222131132-90cb21d7054e
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.4
 	k8s.io/apimachinery v0.37.4

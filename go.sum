@@ -218,8 +218,8 @@ github.com/klauspost/compress v1.20.1 h1:T7kKElXUMXrUJ2E9QhQhxFtcK5rPyLdsGZvdbLM
 github.com/klauspost/compress v1.20.1/go.mod h1:LUdAzn7YLVvxLpc7y3V1m40wESHTgc1422pwwBSKYuI=
 github.com/kubernetes-csi/external-snapshotter/client/v4 v4.2.0 h1:nHHjmvjitIiyPlUHk/ofpgvBcNcawJLtf4PYHORLjAA=
 github.com/kubernetes-csi/external-snapshotter/client/v4 v4.2.0/go.mod h1:YBCo4DoEeDndqvAn6eeu0vWM7QdXmHEeI9cFWplmBys=
-github.com/kyma-project/infrastructure-manager v0.0.0-20261216165403-aa58d4c44ceb h1:P76kTE2dXOi8ES+soX+QD9Aonv50O5UBlP6N46wP9vM=
-github.com/kyma-project/infrastructure-manager v0.0.0-20261216165403-aa58d4c44ceb/go.mod h1:hs6QQKZRvyI1eZYu+2vCzUvs/3ckgCCOuJpWT2QWz8I=
+github.com/kyma-project/infrastructure-manager v0.0.0-20261222131132-90cb21d7054e h1:N8raYeC0crV8Zb8gUxuL5tqJRlJg6ElNOkgk/fjP5l4=
+github.com/kyma-project/infrastructure-manager v0.0.0-20261222131132-90cb21d7054e/go.mod h1:hs6QQKZRvyI1eZYu+2vCzUvs/3ckgCCOuJpWT2QWz8I=
 github.com/kyma-project/lifecycle-manager/api v1.0.0 h1:gUXHjaNMWSt2tskUHG3tijXmh4SdCs0X+SiEDC9hXGA=
 github.com/kyma-project/lifecycle-manager/api v1.0.0/go.mod h1:wbr1nMJFdpQo25JLle8oEub1SBpgClulxOPAPqjcm4c=
 github.com/kyma-project/registry-cache v0.0.0-20261215182142-a9475242502f h1:cS2NQyiSBfMllfITc8ZCt9jrBh/Rg4oPn/fQu0oFjoQ=
